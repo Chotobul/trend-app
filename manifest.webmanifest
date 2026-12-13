@@ -1,0 +1,1 @@
+{"name": "추세추종", "short_name": "추세추종", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#a94f30", "theme_color": "#a94f30", "icons": [{"src": "icon-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
